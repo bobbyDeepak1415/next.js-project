@@ -27,11 +27,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="min-h-full flex flex-col">{children}</body>
     
     <div>
-      <nav>
+      <nav className="text-2xl flex gap-2">
         <Link href='/'>Home</Link>
-        <Link href='/'>About</Link>
-        <Link href='/'>Store</Link>
-        <Link href='/'>Coding_School</Link>
+        <Link href='/about'>About</Link>
+        <Link href='/store'>Store</Link>
+        <Link href='/coding_school'>Coding_School</Link>
       </nav>
     </div>
     </html>
