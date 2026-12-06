@@ -6,6 +6,7 @@ export default function About(){
         <div>
             <h2>About page</h2>
             <Button/>
+            
         </div>
     )
 }
