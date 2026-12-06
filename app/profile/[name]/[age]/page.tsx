@@ -18,7 +18,7 @@ export default async function ProfileAgePage({params}:ProfileAgePageProps){
    
     const username=pageparams.name
     const userage=pageparams.age
-    const user=users.find((u)=>u.name===username && u.age===userage)
+    const user=users.find((u)=>u.name===username && u.age.toString()===userage.toString())
 
     if(!user){
         return (
