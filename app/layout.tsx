@@ -29,7 +29,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <div>
       <nav className="text-2xl flex gap-2">
         <Link href='/'>Home</Link>
-        <Link href='/about'>About</Link>
+        <Link href='/About'>About</Link>
         <Link href='/store'>Store</Link>
         <Link href='/coding_school'>Coding_School</Link>
       </nav>
