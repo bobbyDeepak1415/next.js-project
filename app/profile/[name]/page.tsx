@@ -1,3 +1,4 @@
+import React from 'react'
 
 const users=[
         {id:1,name:"bobby",email:"bobby.deepak@gmail.com",bio:"Loem ipsum dolor sit amet consectetur adipisicing elit. Provident, corporis!"},
@@ -6,31 +7,33 @@ const users=[
         {id:4,name:"King",email:"king.deepak@gmail.com",bio:"Loem ipsum dolor sit amet consectetur adipisicing elit. Provident, corporis!"},
     ]
 
-
     type ProfilePageProps={
-       params:Promise<{name:string,bio:string}>
+        params:Promise<{name:string}>
     }
 
-export default async function ProfilePage({params}:ProfilePageProps){
+
+const page = async ({params}:ProfilePageProps) => {
 
     const pageParams=await params
 
-const username=pageParams.name
+    const username=pageParams.name
 
-const user=users.find((u)=>u.name===username)
 
-if(!user){
-    return <h2>User not found</h2>
+    const user=users.find((u)=>u.name===username)
+
+    if(!user){
+        return (
+            <h2>No user Found...</h2>
+        )
+    }
+
+  return (
+    <div>
+        <h2>Username: {user?.name}</h2>
+      <h3>email: {user?.email}</h3>
+      <p>Bio: {user?.bio}</p>
+    </div>
+  )
 }
 
-    return (
-        <div>
-            <h2>Name: {user?.name}'s Profile</h2>
-           <h3>Email: {user?.email}</h3>
-            <p>{user?.bio}</p>
-        </div>
-    )
-}
-
-
-
+export default page
