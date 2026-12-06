@@ -1,6 +1,6 @@
 type CardProps={
     title:string,
-    price:number
+    price:string
 }
 
 export default function Card({title,price}:CardProps){

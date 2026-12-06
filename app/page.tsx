@@ -5,7 +5,8 @@ const page = () => {
   return (
     <div>
       Hello
-      <Card title="Coffee" price={500}/>
+      <Card title="Coffee" price="400"/>
+      <Card title="Milk" price="300"/>
     </div>
   )
 }
