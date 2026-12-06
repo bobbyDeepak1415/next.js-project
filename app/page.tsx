@@ -7,7 +7,7 @@ const page = () => {
       Hello
       <Card title="Coffee" price="400"/>
       <Card title="Milk" price="300"/>
-                  <button className='bg-gray-600' onClick={someAction}>Click some action</button>
+  <button className='bg-gray-600' onClick={someAction}>Click some action</button>
       
     </div>
   )
