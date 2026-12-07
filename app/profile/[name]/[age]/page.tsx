@@ -3,7 +3,7 @@ import React from 'react'
 
 const users=[
         {id:1,name:"bobby",age:30,email:"bobby.deepak@gmail.com",bio:"Loem ipsum dolor sit amet consectetur adipisicing elit. Provident, corporis!"},
-        {id:2,name:"deepak",age:20,email:"deepak.deepak@gmail.com",bio:"Loem ipsum dolor sit amet consectetur adipisicing elit. Provident, corporis!"},
+        {id:2,name:"deepak",age:20,email:"deepak.deepakkk@gmail.com",bio:"Loem ipsum dolor sit amet consectetur adipisicing elit. Provident, corporis!"},
         {id:3,name:"Leo",age:40,email:"leo.deepak@gmail.com",bio:"Loem ipsum dolor sit amet consectetur adipisicing elit. Provident, corporis!"},
         {id:4,name:"King",age:50,email:"king.deepak@gmail.com",bio:"Loem ipsum dolor sit amet consectetur adipisicing elit. Provident, corporis!"},
     ]
