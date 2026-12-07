@@ -31,11 +31,13 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <Link href='/about'>About</Link>
           <Link href='/store/coding_school'>School</Link>
         </nav>
-        <div className="outline-red-500 h-[80%] w-full">
+        <div className="outline-red-500 border-red-400 border h-[80%] w-full">
 
         
         {children}
+
         </div>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Praesentium nobis consequatur at quidem sequi sapiente eius cupiditate dolor reprehenderit iusto?</p>
         </body>
     </html>
   );
